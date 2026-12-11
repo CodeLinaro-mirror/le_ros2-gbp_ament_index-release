@@ -2,18 +2,20 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>ament_index_python</name>
-  <version>1.14.2</version>
+  <version>1.14.3</version>
   <description>
     Python API to access the ament resource index.
   </description>
 
   <maintainer email="dharini@openrobotics.org">Dharini Dutia</maintainer>
 
-  <license>Apache License 2.0</license>
+  <license>Apache-2.0</license>
 
   <author email="audrow@openrobotics.org">Audrow Nash</author>
   <author>Claire Wang</author>
   <author>Dirk Thomas</author>
+
+  <exec_depend>python3-argcomplete</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
